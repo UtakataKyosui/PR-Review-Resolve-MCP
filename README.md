@@ -1,6 +1,6 @@
 # PR Review MCP Server
 
-[![CI/CD](https://github.com/OWNER/REPO/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/REPO/actions/workflows/ci.yml)
+[![CI/CD](https://github.com/UtakataKyosui/PR-Review-Resolve-MCP/actions/workflows/ci.yml/badge.svg)](https://github.com/UtakataKyosui/PR-Review-Resolve-MCP/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 GitHub PR レビューコメントを取得・応答・解決するためのMCPサーバーです。

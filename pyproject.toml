@@ -27,9 +27,9 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/OWNER/REPO"
-Repository = "https://github.com/OWNER/REPO"
-Issues = "https://github.com/OWNER/REPO/issues"
+Homepage = "https://github.com/UtakataKyosui/PR-Review-Resolve-MCP"
+Repository = "https://github.com/UtakataKyosui/PR-Review-Resolve-MCP"
+Issues = "https://github.com/UtakataKyosui/PR-Review-Resolve-MCP/issues"
 
 [project.optional-dependencies]
 dev = [
