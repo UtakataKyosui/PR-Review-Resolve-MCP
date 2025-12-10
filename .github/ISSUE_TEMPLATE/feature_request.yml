@@ -1,0 +1,41 @@
+name: 機能リクエスト
+description: 新機能を提案する
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        機能リクエストありがとうございます！あなたのアイデアを聞かせてください。
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: 解決したい問題
+      description: この機能リクエストに関連する問題について説明してください
+      placeholder: 例：〇〇を行うときに、△△ができないので困っています
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: 提案する解決策
+      description: どのような機能・解決策を望んでいますか？
+      placeholder: 例：〇〇という機能があれば、△△が可能になります
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 代替案
+      description: 検討した他の解決策や機能があれば説明してください
+      placeholder: 例：□□という方法も考えましたが、〇〇の方が良いと思います
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: 追加情報
+      description: その他、この機能リクエストに関連する情報があれば記載してください
+      placeholder: 例：参考になるリンク、スクリーンショット、コード例など
